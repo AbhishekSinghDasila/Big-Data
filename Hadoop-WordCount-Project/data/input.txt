@@ -1,0 +1,4 @@
+hadoop is big data platform
+hadoop is used for distributed processing
+big data is powerful and scalable
+hadoop handles large scale data efficiently

@@ -1,0 +1,16 @@
+and	1
+big	2
+data	3
+distributed	1
+efficiently	1
+for	1
+hadoop	3
+handles	1
+is	3
+large	1
+platform	1
+powerful	1
+processing	1
+scalable	1
+scale	1
+used	1
